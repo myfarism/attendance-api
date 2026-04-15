@@ -1,0 +1,8 @@
+DATABASE_URL=postgresql://postgres:password@db:5432/attendance_db
+SECRET_KEY=ganti-ini-dengan-secret-key
+ALGORITHM=HS256
+ACCESS_TOKEN_EXPIRE_MINUTES=480
+TFLITE_MODEL_PATH=ml/mobilenet_face_attendance.tflite
+CLASS_INDICES_PATH=ml/class_indices.json
+CONFIDENCE_THRESHOLD=0.85
+KERAS_MODEL_PATH=ml/mobilenet_face_attendance.keras
